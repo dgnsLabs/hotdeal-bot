@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:53:26+09:00",
+  "generated_at": "2026-12-04T22:02:09+09:00",
   "source": "live",
   "site_url": "https://dgnslabs.github.io/hotdeal-bot/",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
@@ -9,12 +9,12 @@
     "rocket_only": true
   },
   "stats": {
-    "fetched": 214,
+    "fetched": 215,
     "kept": 60,
-    "new": 37,
+    "new": 20,
     "api_calls": 7,
     "search_calls": 0,
-    "dropped_non_rocket": 10,
+    "dropped_non_rocket": 11,
     "rocket_only": true,
     "rocket": 60,
     "cdn_images": 60,
@@ -22,74 +22,74 @@
       "refurb": 0,
       "it": 27,
       "living": 16,
-      "beauty": 16,
-      "etc": 1
+      "beauty": 15,
+      "etc": 2
     },
     "errors": []
   },
   "deals": [
     {
-      "id": "6354913981",
-      "name": "[로켓프레시] 델몬트 필리핀 바나나",
-      "price": 4270,
+      "id": "8327014931",
+      "name": "카프 대용량 무드등 듀얼 가습기 1.5L",
+      "price": 14900,
+      "original_price": null,
+      "discount_rate": null,
+      "discount_source": null,
+      "category": "가전·IT",
+      "category_key": "it",
+      "category_name": "가전디지털",
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/f56a/caf6cc397d412d45c644aeea42b287c3cdb110b1ce74370dc8e129cad3f4.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8327014931&itemId=24038716305&vendorItemId=91290620794&traceid=V0-143-57939b9d829b8d8f&pt=0&slot=24",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "골드박스",
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "8675445240",
+      "name": "[로켓프레시] 지글리오 버터 24개입 (냉동)",
+      "price": 9280,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "로켓프레시",
-      "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/370474766020015-8d1402c6-dfce-43c2-aca8-2143c2e41c79.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6354913981&itemId=16734614225&vendorItemId=83916573827&traceid=V0-143-00ed3a19fda4e0e4&pt=0&slot=15",
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/235990499244528-e7ac6dbb-1019-4f91-b092-63106e071c1d.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8675445240&itemId=25184593249&vendorItemId=92181423904&traceid=V0-143-87e586a48d7de0e9&pt=0&slot=27",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "골드박스",
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "8598190032",
-      "name": "차오차이 130 직화 간짜장",
-      "price": 10480,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "생활·식품",
-      "category_key": "living",
-      "category_name": "식품",
-      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1010302191162596-65bcacad-8f9e-46c1-925c-04e1defe4e59.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8598190032&itemId=26071791509&vendorItemId=88779853101&traceid=V0-143-6523d62f5957f086&pt=0&slot=28",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "골드박스",
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "9701085029",
-      "name": "웰티움 고급의류 니트 스웨터 보풀변형 방지 세탁망",
-      "price": 11740,
+      "id": "8971750729",
+      "name": "쏘픽 일회용 마스크 대형",
+      "price": 9340,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "생활용품",
-      "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2e2f5173-91d1-4952-ab77-95f08f7ad81c8663850433804542516.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9701085029&itemId=29259011832&vendorItemId=96176909347&traceid=V0-143-67bcc8af42b68dc2&pt=0&slot=17",
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/272996331344959-fa142b65-1a8b-4e2d-bdcf-903b0184dee5.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8971750729&itemId=26268075439&vendorItemId=93246276681&traceid=V0-143-b22d81d31a543241&pt=0&slot=23",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "골드박스",
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "328677319",
@@ -101,7 +101,7 @@
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "생활용품",
-      "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/515679525385799-751eee87-4f8c-4bcc-9784-4e2403f5c115.jpg",
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/515679525385799-751eee87-4f8c-4bcc-9784-4e2403f5c115.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=328677319&itemId=1051091399&vendorItemId=5517808550&traceid=V0-143-580cc5149a5b3679&pt=0&slot=3",
       "rocket": true,
       "free_shipping": false,
@@ -110,91 +110,70 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "6673701892",
-      "name": "맛선생 멸치 디포리 국물내기 한알 40개입",
-      "price": 12480,
+      "id": "6173326101",
+      "name": "곰곰 닭다리 순살치킨가라아게",
+      "price": 13360,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "생활·식품",
       "category_key": "living",
-      "category_name": "식품",
-      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/145734283133507-91349585-c1ee-41c9-9cfa-97abd65d268f.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6673701892&itemId=19421888123&vendorItemId=86533347805&traceid=V0-143-c682d968798fb619&pt=0&slot=12",
+      "category_name": "로켓프레시",
+      "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/1025_amir_coupang_oct_80k/402b/9211f3119ae6336d9a0542f0ed6537bde74121843ace55548ef4632d1615.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6173326101&itemId=12065231511&vendorItemId=79337287773&traceid=V0-143-6e4a456073474656&pt=0&slot=17",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "골드박스",
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "7858510883",
-      "name": "에스프레소스틱 로얄 헤이즐넛",
-      "price": 13900,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "생활·식품",
-      "category_key": "living",
-      "category_name": "식품",
-      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/3410366628818350-609dc06b-96aa-4dfe-a623-d2522d742734.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7858510883&itemId=21438704874&vendorItemId=3063641674&traceid=V0-143-9ac3ddd08d7ec97c&pt=0&slot=13",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "골드박스",
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "8903775187",
-      "name": "해피콜 체인지 다이아몬드 IH 프라이팬",
-      "price": 15400,
+      "id": "7757581220",
+      "name": "EZn이지엔 슬라이더 지퍼백 4종 세트",
+      "price": 15600,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "주방용품",
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/07/09/10/7/e0bc363a-ef2e-4920-869e-1d4522086342.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8903775187&itemId=26001944577&vendorItemId=92984097229&traceid=V0-143-7d79db2f6ef1a3a1&pt=0&slot=9",
+      "image": "https://thumbnail9.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/64614910646334-d1bb09b5-3598-4f6e-af34-3f500e1159fa.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7757581220&itemId=20320826617&vendorItemId=78397862541&traceid=V0-143-7978b8f32b43cb4c&pt=0&slot=6",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "골드박스",
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "6592611276",
-      "name": "아베나 프레쉬그립 비닐장갑 플렉스",
-      "price": 15800,
+      "id": "9219436965",
+      "name": "피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품",
+      "price": 15950,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "생활·식품",
       "category_key": "living",
-      "category_name": "주방용품",
-      "image": "https://t2a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/75092213444189-4d1c0bc7-aebf-4f73-9d0e-510ddf65b730.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6592611276&itemId=19850400919&vendorItemId=86951610760&traceid=V0-143-ab67faaa85a205c0&pt=0&slot=23",
+      "category_name": "생활용품",
+      "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/04/07/11/0/7fb0e825-fcba-4725-b9e1-56d1ae6cb2d2.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9219436965&itemId=27242368652&vendorItemId=95181766755&traceid=V0-143-48f3027e4e99c5c0&pt=0&slot=22",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "골드박스",
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "9254396859",
@@ -206,7 +185,7 @@
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "생활용품",
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/84260456228561-aa7bbef2-e031-4324-9be4-6b2f2fd243a2.jpg",
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/84260456228561-aa7bbef2-e031-4324-9be4-6b2f2fd243a2.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9254396859&itemId=27375280888&vendorItemId=94341183135&traceid=V0-143-0581197e77a3c478&pt=0&slot=2",
       "rocket": true,
       "free_shipping": false,
@@ -215,28 +194,28 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "8492142521",
-      "name": "이플린 크리스마스 인테리어장식 미니어처 나무기차 + 원형러그",
-      "price": 17900,
+      "id": "303828655",
+      "name": "생생포크 한돈 앞다리살 불고기용 (냉장)",
+      "price": 16610,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "생활·식품",
       "category_key": "living",
-      "category_name": "가구/홈인테리어",
-      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/237246412903904-ccb8cfee-e3f7-4164-8af9-a0fbde4d20ef.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8492142521&itemId=15818936444&vendorItemId=83030863585&traceid=V0-143-f4b47a25af1fb1a5&pt=0&slot=21",
+      "category_name": "로켓프레시",
+      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/4819354755725224-0866d803-1610-46e1-a4f7-eaf10fedf298.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=303828655&itemId=955880064&vendorItemId=5353393934&traceid=V0-143-d35cc7cb814e9545&pt=0&slot=4",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "골드박스",
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "1650352",
@@ -248,8 +227,8 @@
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "식품",
-      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2535373235138395-ef3aae31-8011-499d-9cda-e4cdebd02201.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=1650352&itemId=606928577&vendorItemId=3001012622&traceid=V0-143-ecf52472c7a92d9a&pt=0&slot=24",
+      "image": "https://thumbnail3.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2535373235138395-ef3aae31-8011-499d-9cda-e4cdebd02201.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=1650352&itemId=606928577&vendorItemId=3001012622&traceid=V0-143-ecf52472c7a92d9a&pt=0&slot=9",
       "rocket": true,
       "free_shipping": false,
       "tags": [
@@ -257,20 +236,20 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8906599125",
       "name": "키루에 폴딩 수납장 리빙박스 수납 정리함 접이식 보관함 이동식 트롤리 다용도 수납함 플라스틱 사물함 리빙박스수납박스 대형가정용 장난감 수납장 옷정리함",
-      "price": 31500,
+      "price": 29600,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "가구/홈인테리어",
-      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2791/6ece3cd6a62056826f9746892dcc141af74eb21b2c2583401dfa54b7dce7.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8906599125&itemId=29268514329&vendorItemId=96273610266&traceid=V0-143-0e8f1aba4aede783&pt=0&slot=4",
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/2791/6ece3cd6a62056826f9746892dcc141af74eb21b2c2583401dfa54b7dce7.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8906599125&itemId=29268514329&vendorItemId=96273610266&traceid=V0-143-0e8f1aba4aede783&pt=0&slot=8",
       "rocket": true,
       "free_shipping": false,
       "tags": [
@@ -278,7 +257,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "9453125318",
@@ -290,8 +269,8 @@
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "주방용품",
-      "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/03/16/10/6/9d914f83-f480-4e7f-bbcb-b56243c19acf.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9453125318&itemId=28123448272&vendorItemId=95079193646&traceid=V0-143-f64050daf3722718&pt=0&slot=26",
+      "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/03/16/10/6/9d914f83-f480-4e7f-bbcb-b56243c19acf.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9453125318&itemId=28123448272&vendorItemId=95079193646&traceid=V0-143-f64050daf3722718&pt=0&slot=10",
       "rocket": true,
       "free_shipping": false,
       "tags": [
@@ -299,49 +278,28 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "7278837071",
-      "name": "페츠모아 냄새잡는 요술 배변패드 엣지 레몬향",
-      "price": 43900,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "생활·식품",
-      "category_key": "living",
-      "category_name": "반려/애완용품",
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/24611371636360-5256aa27-d1a7-478e-9e16-78c65c72a8e9.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7278837071&itemId=369296532&vendorItemId=3896130546&traceid=V0-143-3633a1f072fe2e73&pt=0&slot=18",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "골드박스",
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "8803833740",
-      "name": "ELLE PARIS EXO 하이드라 수딩크림 [수분장벽 개선 임상]",
-      "price": 7090,
+      "id": "9597427089",
+      "name": "블루나 본 시그니처 도톰한 아기 물티슈 엠보싱 캡형",
+      "price": 11070,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "뷰티·패션",
       "category_key": "beauty",
-      "category_name": "뷰티",
-      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/67476399426519-b29349e7-8186-4905-aeb2-450cb703441c.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8803833740&itemId=25638326833&vendorItemId=92628355571&traceid=V0-143-3c01196be6afdab8&pt=0&slot=7",
+      "category_name": "출산/유아",
+      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/06/11/11/4/1514ea10-ee4d-4029-9908-e72479f366bf.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9597427089&itemId=28650600903&vendorItemId=95593067149&traceid=V0-143-7530fccb03a2ca35&pt=0&slot=12",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "골드박스",
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "6333431537",
@@ -353,8 +311,8 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "패션잡화",
-      "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/133551248173467-0a221aae-8db2-46be-93f0-cabb3baf9148.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6333431537&itemId=13253790534&vendorItemId=80511600772&traceid=V0-143-9b0cd18fa1490065&pt=0&slot=19",
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/43941007383269-72f11b65-3b95-466c-8d07-9ae5b9243624.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6333431537&itemId=13253790527&vendorItemId=80511600732&traceid=V0-143-9b0cd18fa1490065&pt=0&slot=5",
       "rocket": true,
       "free_shipping": false,
       "tags": [
@@ -362,7 +320,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8130597805",
@@ -374,8 +332,8 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "출산/유아",
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2697196640070417-fc758c7c-3298-4a3f-bf7f-5ec9d277fa9c.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8130597805&itemId=23089171137&vendorItemId=86213563397&traceid=V0-143-bd22f6f7ad4c4423&pt=0&slot=20",
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1385926810832431-d39d5cfc-e5b8-4e80-8df0-d408e06ec6a6.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8130597805&itemId=23089169320&vendorItemId=85500835337&traceid=V0-143-bd22f6f7ad4c4423&pt=0&slot=7",
       "rocket": true,
       "free_shipping": false,
       "tags": [
@@ -383,7 +341,49 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "8207994450",
+      "name": "세타필 울트라 젠틀 리프레싱 바디워시",
+      "price": 14860,
+      "original_price": null,
+      "discount_rate": null,
+      "discount_source": null,
+      "category": "뷰티·패션",
+      "category_key": "beauty",
+      "category_name": "뷰티",
+      "image": "https://thumbnail12.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/325901341141937-652cf372-0b71-47da-b75d-aa0edd0543f1.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8207994450&itemId=17146178283&vendorItemId=5628306897&traceid=V0-143-acbb744c13791946&pt=0&slot=13",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "골드박스",
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "1176713569",
+      "name": "일리윤 히알루론 모이스춰 수분크림",
+      "price": 15500,
+      "original_price": null,
+      "discount_rate": null,
+      "discount_source": null,
+      "category": "뷰티·패션",
+      "category_key": "beauty",
+      "category_name": "뷰티",
+      "image": "https://t5c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/90486168055398-f2d58618-5183-4550-b313-1b597d154ec1.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=1176713569&itemId=2466672037&vendorItemId=84723561571&traceid=V0-143-1916b055d546e264&pt=0&slot=26",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "골드박스",
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "7006899364",
@@ -395,8 +395,8 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "뷰티",
-      "image": "https://thumbnail7.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/232595096484475-f586304b-78fb-4417-b0a3-4adeaac914b9.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7006899364&itemId=22849312408&vendorItemId=89883992192&traceid=V0-143-1b2af0e58440a4a0&pt=0&slot=25",
+      "image": "https://t4a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/232595096484475-f586304b-78fb-4417-b0a3-4adeaac914b9.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7006899364&itemId=22849312408&vendorItemId=89883992192&traceid=V0-143-1b2af0e58440a4a0&pt=0&slot=15",
       "rocket": true,
       "free_shipping": false,
       "tags": [
@@ -404,28 +404,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "9794273960",
-      "name": "제이엠솔루션 탄력 수분 미백 앰플 마스크 콜라겐 10p + 세라마이드 10p + 비타C 10p 세트",
-      "price": 25500,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "뷰티·패션",
-      "category_key": "beauty",
-      "category_name": "뷰티",
-      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/10/27/18/0/e444d4d7-58ae-4407-a804-11ba7f72bcbd.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9794273960&itemId=29325432742&vendorItemId=96239800672&traceid=V0-143-a1d58907049cb5f9&pt=0&slot=22",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "골드박스",
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "9198545970",
@@ -437,8 +416,8 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "뷰티",
-      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/11/20/15/3/a8500d0e-b3a3-4f3f-bc93-349994212193.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9198545970&itemId=27156063642&vendorItemId=94123845887&traceid=V0-143-b52937562ba1eb30&pt=0&slot=10",
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2025/11/20/15/3/a8500d0e-b3a3-4f3f-bc93-349994212193.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9198545970&itemId=27156063642&vendorItemId=94123845887&traceid=V0-143-b52937562ba1eb30&pt=0&slot=14",
       "rocket": true,
       "free_shipping": false,
       "tags": [
@@ -446,28 +425,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "9750833078",
-      "name": "베네통키즈 니트 패딩 부츠",
-      "price": 55000,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "뷰티·패션",
-      "category_key": "beauty",
-      "category_name": "패션잡화",
-      "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2026/09/29/17/3/36dc2639-915b-45e8-a7a4-4ffaad0e8fbe.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9750833078&itemId=29197042196&vendorItemId=96117595247&traceid=V0-143-856d304f0416588e&pt=0&slot=27",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "골드박스",
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "7821881474",
@@ -479,7 +437,7 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "패션잡화",
-      "image": "https://t1a.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8466/0e3e9ef8b336ebbc478a838ae3580489762a7c7b197c055c8aa692c8bc91.jpg",
+      "image": "https://t2c.coupangcdn.com/thumbnails/remote/512x512ex/image/vendor_inventory/8466/0e3e9ef8b336ebbc478a838ae3580489762a7c7b197c055c8aa692c8bc91.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7821881474&itemId=26676444568&vendorItemId=88846135453&traceid=V0-143-08f7bf259de5c314&pt=0&slot=1",
       "rocket": true,
       "free_shipping": false,
@@ -488,47 +446,67 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "8412528497",
-      "name": "지파워 초고속 가정용 충전기 PD25W USB C + 케이블",
-      "price": 12900,
-      "original_price": 23800,
-      "discount_rate": 45.8,
+      "id": "9682171979",
+      "name": "브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p",
+      "price": 23900,
+      "original_price": 38210,
+      "discount_rate": 37.5,
       "discount_source": "history",
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image12.coupangcdn.com/image/retail/images/64790272276216-efc75e54-5b82-443e-a7c2-8176e9329575.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8412528497&itemId=27585914597&vendorItemId=91340765364&traceid=V0-113-ed33d597ead95ac8&pt=0&slot=19",
+      "image": "https://image8.coupangcdn.com/image/retail/images/9591836727990-8c6324b4-4e94-4942-a4ea-e2374e1a1289.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9682171979&itemId=23756832465&vendorItemId=90781295338&traceid=V0-113-cf60c26154a52b84&pt=0&slot=6",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
-      "first_seen": "2026-12-03T05:13:48+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8554238867",
       "name": "Apple 정품 전원 어댑터 20W USB C",
-      "price": 19750,
+      "price": 19800,
       "original_price": 25890,
-      "discount_rate": 23.7,
+      "discount_rate": 23.5,
       "discount_source": "history",
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://static.coupangcdn.com/image/1025_amir_coupang_oct_80k/337c/6f9e8514fcfd9526e0eabab41c0ae0a2fa18aff939c9b55904b8805717dc.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8554238867&itemId=3892998437&vendorItemId=88946948908&traceid=V0-113-8928c09ffaab5c3f&pt=0&slot=26",
+      "image": "https://image15.coupangcdn.com/image/1025_amir_coupang_oct_80k/337c/6f9e8514fcfd9526e0eabab41c0ae0a2fa18aff939c9b55904b8805717dc.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8554238867&itemId=3892998437&vendorItemId=88946948908&traceid=V0-113-8928c09ffaab5c3f&pt=0&slot=24",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-11-18T14:59:36+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "8549272685",
+      "name": "키오시아 EXCERIA 마이크로 메모리 카드 홈캠 블랙박스 CCTV SD LMEX1L064GG4",
+      "price": 18900,
+      "original_price": 21900,
+      "discount_rate": 13.7,
+      "discount_source": "history",
+      "category": "가전·IT",
+      "category_key": "it",
+      "category_name": "가전디지털",
+      "image": "https://image4.coupangcdn.com/image/retail/images/116306729351983-be268789-2db2-4eb3-893c-e91bfe90c026.jpeg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8549272685&itemId=29274029338&vendorItemId=83542711457&traceid=V0-113-2fa0668b9b90edb2&pt=0&slot=31",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8371426122",
@@ -540,7 +518,7 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img5c.coupangcdn.com/image/retail/images/45980923822783-c7e5456a-babc-42be-964f-1f5fb074573c.jpg",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/45980923822783-c7e5456a-babc-42be-964f-1f5fb074573c.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8371426122&itemId=24191037916&vendorItemId=93060581945&traceid=V0-113-a4c449bdaf9cc908&pt=0&slot=66",
       "rocket": true,
       "free_shipping": false,
@@ -548,27 +526,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-01T23:31:12+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "9427713974",
-      "name": "디에스가추몰 충전식 무선 멀티 핸디 청소기 강력 흡입 초경량 진공청소기",
-      "price": 16690,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "가전·IT",
-      "category_key": "it",
-      "category_name": "가전디지털",
-      "image": "https://image3.coupangcdn.com/image/vendor_inventory/650b/79ec61ae07b1646a354e91f38d68f2c0e30750b54f1e79d6002d0840c05d.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9427713974&itemId=28026946675&vendorItemId=96175595052&traceid=V0-113-9f4d45253e4894f3&pt=0&slot=30",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "6135671310",
@@ -580,7 +538,7 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image10.coupangcdn.com/image/1025_amir_coupang_oct_80k/77ef/31c0a95fbaa628ed987b4d9a03165923d6fabff0f320ed68bdb95bd4465d.jpg",
+      "image": "https://image8.coupangcdn.com/image/1025_amir_coupang_oct_80k/77ef/31c0a95fbaa628ed987b4d9a03165923d6fabff0f320ed68bdb95bd4465d.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6135671310&itemId=26739810964&vendorItemId=88946948877&traceid=V0-113-263cad63aa6054db&pt=0&slot=65",
       "rocket": true,
       "free_shipping": false,
@@ -588,27 +546,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "7925483056",
-      "name": "팬톤 PD 22.5W 초고속충전 대용량 케이블 일체형 미러 보조배터리 10000mAh PGB-20",
-      "price": 18500,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "가전·IT",
-      "category_key": "it",
-      "category_name": "가전디지털",
-      "image": "https://img2a.coupangcdn.com/image/vendor_inventory/a1b0/57d9ec7e0337e5bae389aa591edf5a09c8e556b738cefc533de6331a960e.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7925483056&itemId=21787007376&vendorItemId=88835705816&traceid=V0-113-f89728f61fd6871b&pt=0&slot=13",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8994002212",
@@ -620,35 +558,15 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img4a.coupangcdn.com/image/vendor_inventory/308c/15c2339274eec01c661826709fa8f6d686e02661194cdfd91592a0c6d8ae.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8994002212&itemId=26348869501&vendorItemId=96030147469&traceid=V0-113-d0a6b5508b0fd980&pt=0&slot=27",
+      "image": "https://img1c.coupangcdn.com/image/vendor_inventory/308c/15c2339274eec01c661826709fa8f6d686e02661194cdfd91592a0c6d8ae.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8994002212&itemId=26348869501&vendorItemId=96030147469&traceid=V0-113-d0a6b5508b0fd980&pt=0&slot=25",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "9048273600",
-      "name": "Apple 60W USB-C 충전 케이블",
-      "price": 18900,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "가전·IT",
-      "category_key": "it",
-      "category_name": "가전디지털",
-      "image": "https://static.coupangcdn.com/image/1025_amir_coupang_oct_80k/48c0/e9e3b521a5421706c29b776544b445822d155a7e506a7ceabe021e537f8b.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9048273600&itemId=26434244331&vendorItemId=90965273142&traceid=V0-113-067af63fec292116&pt=0&slot=69",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8369793508",
@@ -660,15 +578,15 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image11.coupangcdn.com/image/vendor_inventory/eb52/65a00714e7aa9a9cb0146139f7e4c1cd2b967726277f86fd7d692dc275a7.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8369793508&itemId=27879909201&vendorItemId=96055862467&traceid=V0-113-ab4a8c8a1980100a&pt=0&slot=35",
+      "image": "https://image12.coupangcdn.com/image/vendor_inventory/eb52/65a00714e7aa9a9cb0146139f7e4c1cd2b967726277f86fd7d692dc275a7.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8369793508&itemId=27879909201&vendorItemId=96055862467&traceid=V0-113-ab4a8c8a1980100a&pt=0&slot=33",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8498887873",
@@ -680,15 +598,35 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image3.coupangcdn.com/image/vendor_inventory/f39b/d95e3c4b7abd45339f82293e8360e23050160d3ebee6ef5723b9b552f293.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8498887873&itemId=24600675528&vendorItemId=91612183770&traceid=V0-113-53ee2dd24dc6f077&pt=0&slot=47",
+      "image": "https://image12.coupangcdn.com/image/vendor_inventory/f39b/d95e3c4b7abd45339f82293e8360e23050160d3ebee6ef5723b9b552f293.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8498887873&itemId=24600675528&vendorItemId=91612183770&traceid=V0-113-53ee2dd24dc6f077&pt=0&slot=45",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "9724359548",
+      "name": "TROKY 초고출력 헤어 드라이기 파워풍량 2500W 전문가용 6단 조절",
+      "price": 22800,
+      "original_price": null,
+      "discount_rate": null,
+      "discount_source": null,
+      "category": "가전·IT",
+      "category_key": "it",
+      "category_name": "가전디지털",
+      "image": "https://img5a.coupangcdn.com/image/vendor_inventory/a5c1/c44e09262b721ebf0c50d96ac576d847e64e36b8690ea436f8da04f9181f.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9724359548&itemId=29100535842&vendorItemId=96177022734&traceid=V0-113-ec68118bc50c813b&pt=0&slot=69",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "7772316248",
@@ -700,7 +638,7 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img4c.coupangcdn.com/image/retail/images/611405215639611-5842002a-d09b-4f2e-88d8-bacaf28d59b5.jpg",
+      "image": "https://image1.coupangcdn.com/image/retail/images/611405215639611-5842002a-d09b-4f2e-88d8-bacaf28d59b5.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7772316248&itemId=20986227057&vendorItemId=88050694887&traceid=V0-113-0de31ba3c3679234&pt=0&slot=68",
       "rocket": true,
       "free_shipping": false,
@@ -708,7 +646,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-03T05:13:48+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "6011227725",
@@ -720,7 +658,7 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img5a.coupangcdn.com/image/1025_amir_coupang_oct_80k/243b/566c5e1c6edc04f8a07a96374c7d03275399cb239fbdc3201a3677c73562.jpg",
+      "image": "https://img1a.coupangcdn.com/image/1025_amir_coupang_oct_80k/243b/566c5e1c6edc04f8a07a96374c7d03275399cb239fbdc3201a3677c73562.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=8",
       "rocket": true,
       "free_shipping": false,
@@ -728,7 +666,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-03T05:13:48+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "324788226",
@@ -740,15 +678,15 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image12.coupangcdn.com/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-113-3edcd694e7edecd4&pt=0&slot=4",
+      "image": "https://img5c.coupangcdn.com/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-113-3edcd694e7edecd4&pt=0&slot=3",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-03T05:13:48+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8999614825",
@@ -760,15 +698,15 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img5c.coupangcdn.com/image/vendor_inventory/4c2c/129594349ac21ae0871877202234af6a6d819c8686a001f7ec75efd7b960.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8999614825&itemId=26372111897&vendorItemId=96001243115&traceid=V0-113-f2db7f312cdbdad8&pt=0&slot=42",
+      "image": "https://image9.coupangcdn.com/image/vendor_inventory/4c2c/129594349ac21ae0871877202234af6a6d819c8686a001f7ec75efd7b960.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8999614825&itemId=26372111897&vendorItemId=96001243115&traceid=V0-113-f2db7f312cdbdad8&pt=0&slot=40",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-01T23:31:12+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "6159950381",
@@ -780,15 +718,15 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img4a.coupangcdn.com/image/vendor_inventory/4a55/bb17dfccd4149734ce08b7950e55467cdbc896ba7f2444a7b51ad6bbdf32.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6159950381&itemId=11948008563&vendorItemId=3299873959&traceid=V0-113-a5be5e5f7b0a2d69&pt=0&slot=28",
+      "image": "https://image5.coupangcdn.com/image/vendor_inventory/4a55/bb17dfccd4149734ce08b7950e55467cdbc896ba7f2444a7b51ad6bbdf32.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6159950381&itemId=11948008563&vendorItemId=3299873959&traceid=V0-113-a5be5e5f7b0a2d69&pt=0&slot=26",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8729115745",
@@ -800,55 +738,75 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img1a.coupangcdn.com/image/retail/images/3119329271198321-48837eec-1d55-42ff-b5b1-58bf6a3ac38a.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=23",
+      "image": "https://img3c.coupangcdn.com/image/retail/images/3119329271198321-48837eec-1d55-42ff-b5b1-58bf6a3ac38a.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=21",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-11-27T15:52:19+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "2068932759",
-      "name": "필립스 3000 시리즈 무선 전기 주전자",
-      "price": 25100,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "가전·IT",
-      "category_key": "it",
-      "category_name": "가전디지털",
-      "image": "https://image13.coupangcdn.com/image/1025_amir_coupang_oct_80k/7ee2/189c2a945b4cf40229b71a9b0fad53a8e1b874a7548600a6ab13664002ce.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=2068932759&itemId=3515436046&vendorItemId=71501561600&traceid=V0-113-4e57f5c60cc75e80&pt=0&slot=54",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-01T23:31:12+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "9039184892",
       "name": "Rotima  대용량 초음파 가습기 4L 무소음 무드등 간편 통세척 사무실 탁상용 가정용 가습기",
-      "price": 26900,
+      "price": 24900,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image14.coupangcdn.com/image/vendor_inventory/1324/f88329eecb87e91da64d4b7546ca76cf803bf1df0800046d27b67bb588f7.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9039184892&itemId=26519737262&vendorItemId=96041413864&traceid=V0-113-f8975315d57dc6d4&pt=0&slot=43",
+      "image": "https://img5c.coupangcdn.com/image/vendor_inventory/1324/f88329eecb87e91da64d4b7546ca76cf803bf1df0800046d27b67bb588f7.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9039184892&itemId=26519737262&vendorItemId=96041413864&traceid=V0-113-f8975315d57dc6d4&pt=0&slot=41",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-11-26T05:23:22+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "5001745972",
+      "name": "Apple 정품 라이트닝 이어팟",
+      "price": 25270,
+      "original_price": null,
+      "discount_rate": null,
+      "discount_source": null,
+      "category": "가전·IT",
+      "category_key": "it",
+      "category_name": "가전디지털",
+      "image": "https://img5c.coupangcdn.com/image/1025_amir_coupang_oct_80k/8084/3675c1bc458485fe2bdc8780228366a7aaf1f09bcd32fe6b94471f09e75b.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=5001745972&itemId=23686271502&vendorItemId=90711442673&traceid=V0-113-57599c7d00aef45d&pt=0&slot=60",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "2068932759",
+      "name": "필립스 3000 시리즈 무선 전기 주전자",
+      "price": 25900,
+      "original_price": null,
+      "discount_rate": null,
+      "discount_source": null,
+      "category": "가전·IT",
+      "category_key": "it",
+      "category_name": "가전디지털",
+      "image": "https://image2.coupangcdn.com/image/1025_amir_coupang_oct_80k/7ee2/189c2a945b4cf40229b71a9b0fad53a8e1b874a7548600a6ab13664002ce.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=2068932759&itemId=3515436046&vendorItemId=71501561600&traceid=V0-113-4e57f5c60cc75e80&pt=0&slot=51",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-01T23:31:12+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8409565251",
@@ -860,15 +818,15 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image4.coupangcdn.com/image/retail/images/157766023839664-314b0d8b-eb9c-4fa1-8e5b-800285aba369.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8409565251&itemId=29207297589&vendorItemId=91330020770&traceid=V0-113-0d640019a5101fe5&pt=0&slot=46",
+      "image": "https://image12.coupangcdn.com/image/retail/images/157766023839664-314b0d8b-eb9c-4fa1-8e5b-800285aba369.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8409565251&itemId=29207297589&vendorItemId=91330020770&traceid=V0-113-0d640019a5101fe5&pt=0&slot=44",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "310080038",
@@ -880,7 +838,7 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image2.coupangcdn.com/image/retail/images/56392909729820-4eac864e-b5a5-498a-bfa2-ff4ec0ab10e1.png",
+      "image": "https://img3a.coupangcdn.com/image/retail/images/56392909729820-4eac864e-b5a5-498a-bfa2-ff4ec0ab10e1.png",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=310080038&itemId=977484067&vendorItemId=5392665218&traceid=V0-113-c73a6d2a7fbf4b52&pt=0&slot=62",
       "rocket": true,
       "free_shipping": false,
@@ -888,39 +846,19 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
-    },
-    {
-      "id": "8300107736",
-      "name": "Apple USB-C 커넥터 EarPods",
-      "price": 28000,
-      "original_price": null,
-      "discount_rate": null,
-      "discount_source": null,
-      "category": "가전·IT",
-      "category_key": "it",
-      "category_name": "가전디지털",
-      "image": "https://image10.coupangcdn.com/image/1025_amir_coupang_oct_80k/f4ad/0b8783dc665eaa6b7088efd8152d14d08f51878a3a5bb80b1eb67a60a775.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8300107736&itemId=25246423475&vendorItemId=90965273088&traceid=V0-113-6d3bd893a0f3e865&pt=0&slot=2",
-      "rocket": true,
-      "free_shipping": false,
-      "tags": [
-        "로켓배송"
-      ],
-      "first_seen": "2026-12-01T08:55:18+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "4604878225",
       "name": "닌자 프로페셔널 초퍼 핸드블렌더",
-      "price": 49000,
+      "price": 48990,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img4c.coupangcdn.com/image/vendor_inventory/0fe9/43a78d28d01977c1c740cd27436edc21e17efe141add062b43410d531411.jpg",
+      "image": "https://image4.coupangcdn.com/image/vendor_inventory/0fe9/43a78d28d01977c1c740cd27436edc21e17efe141add062b43410d531411.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=4604878225&itemId=5684276777&vendorItemId=72983142950&traceid=V0-113-c9ba0e2161c6e2c7&pt=0&slot=64",
       "rocket": true,
       "free_shipping": false,
@@ -928,7 +866,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-11-28T15:25:58+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "9718465477",
@@ -940,27 +878,27 @@
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img5a.coupangcdn.com/image/vendor_inventory/b8c4/98f50fa40759853e721dc0768c2b4ae490ab1a27e6a39ec03089a599261c.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9718465477&itemId=29081902021&vendorItemId=96007684791&traceid=V0-113-e5f1a5bd516eed76&pt=0&slot=34",
+      "image": "https://image10.coupangcdn.com/image/vendor_inventory/b8c4/98f50fa40759853e721dc0768c2b4ae490ab1a27e6a39ec03089a599261c.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9718465477&itemId=29081902021&vendorItemId=96007684791&traceid=V0-113-e5f1a5bd516eed76&pt=0&slot=32",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-01T23:31:12+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "6784715012",
       "name": "쿠쿠 전자레인지 다이얼식 20L",
-      "price": 58310,
+      "price": 59200,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image11.coupangcdn.com/image/retail/images/1739905866850695-52c0e620-29f6-47c8-9f08-66f8f62b67e7.jpg",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/1739905866850695-52c0e620-29f6-47c8-9f08-66f8f62b67e7.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6784715012&itemId=15967393537&vendorItemId=5493101444&traceid=V0-113-70e181a43b411328&pt=0&slot=12",
       "rocket": true,
       "free_shipping": false,
@@ -968,19 +906,19 @@
         "로켓배송"
       ],
       "first_seen": "2026-11-27T15:52:19+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "9019055318",
       "name": "삼성전자 갤럭시 버즈3 FE 블루투스 이어폰",
-      "price": 131100,
+      "price": 131340,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://image10.coupangcdn.com/image/retail/images/168637284916747-6f2d840c-fc2c-4e35-ac63-3df6cc7dd9cc.jpg",
+      "image": "https://image2.coupangcdn.com/image/retail/images/168637284916747-6f2d840c-fc2c-4e35-ac63-3df6cc7dd9cc.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9019055318&itemId=26442741419&vendorItemId=93418323317&traceid=V0-113-1ffb8e6cf2c2ae7c&pt=0&slot=63",
       "rocket": true,
       "free_shipping": false,
@@ -988,47 +926,47 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8106270209",
       "name": "Apple 애플펜슬 프로",
-      "price": 164570,
+      "price": 161770,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img4c.coupangcdn.com/image/vendor_inventory/7a65/fa897b1f927e6742d8a68adcab59725aa439f07836f2be9dc113ca5ab332.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8106270209&itemId=22947179438&vendorItemId=89981484435&traceid=V0-113-ba85b1c9289d1f3f&pt=0&slot=39",
+      "image": "https://image5.coupangcdn.com/image/vendor_inventory/7a65/fa897b1f927e6742d8a68adcab59725aa439f07836f2be9dc113ca5ab332.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8106270209&itemId=22947179438&vendorItemId=89981484435&traceid=V0-113-ba85b1c9289d1f3f&pt=0&slot=38",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-01T08:55:18+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "9024163013",
-      "name": "Apple 2025 에어팟 프로 3 USB-C 블루투스 이어폰",
-      "price": 296000,
+      "id": "9024167576",
+      "name": "Apple 아이폰 17 Pro 자급제",
+      "price": 1611000,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "가전·IT",
       "category_key": "it",
       "category_name": "가전디지털",
-      "image": "https://img4a.coupangcdn.com/image/retail/images/13880464300917-2f4f4e1b-9bb7-4b73-ba97-0ea444b9e2d9.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9024163013&itemId=26462308675&vendorItemId=93437588392&traceid=V0-113-848acafd9e852dbc&pt=0&slot=1",
+      "image": "https://img2c.coupangcdn.com/image/retail/images/24628722769186-fdfe4254-6d75-4837-bf0a-0268ef1b3807.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9024167576&itemId=26462330287&vendorItemId=93437609640&traceid=V0-113-81d4af092486a31f&pt=0&slot=36",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
-      "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "7869554357",
@@ -1040,15 +978,15 @@
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "식품",
-      "image": "https://img2c.coupangcdn.com/image/retail/images/72118911526235-307e16d6-4196-4c54-8ea0-c9a9d10fe1ab.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7869554357&itemId=20151857085&vendorItemId=86493936096&traceid=V0-113-17c2a755e3c9640f&pt=0&slot=2",
+      "image": "https://image2.coupangcdn.com/image/retail/images/72118911526235-307e16d6-4196-4c54-8ea0-c9a9d10fe1ab.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7869554357&itemId=20151857085&vendorItemId=86493936096&traceid=V0-113-17c2a755e3c9640f&pt=0&slot=3",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8274844249",
@@ -1060,55 +998,95 @@
       "category": "생활·식품",
       "category_key": "living",
       "category_name": "생활용품",
-      "image": "https://image8.coupangcdn.com/image/retail/images/238446864521076-cfff6bc5-8d70-4fd3-86b0-6c1dcf0e3e68.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=23",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/238446864521076-cfff6bc5-8d70-4fd3-86b0-6c1dcf0e3e68.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=27",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "8085379688",
-      "name": "팬틴 케라틴 극손상케어 컨디셔너 프루티플로럴향",
-      "price": 9430,
-      "original_price": 18900,
-      "discount_rate": 50.1,
+      "id": "7134558328",
+      "name": "크리넥스 안심 3겹 키친타올",
+      "price": 6820,
+      "original_price": 12310,
+      "discount_rate": 44.6,
       "discount_source": "history",
-      "category": "뷰티·패션",
-      "category_key": "beauty",
-      "category_name": "뷰티",
-      "image": "https://image8.coupangcdn.com/image/retail/images/122155209031162-dc0a77ab-e276-4d71-a111-e6862c4cd7b5.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8085379688&itemId=22293595882&vendorItemId=89339135026&traceid=V0-113-5ffb50fdf7bb0599&pt=0&slot=29",
+      "category": "생활·식품",
+      "category_key": "living",
+      "category_name": "생활용품",
+      "image": "https://image7.coupangcdn.com/image/retail/images/212202820595125-a3283e0c-7c03-4898-b6ae-731fc724862a.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7134558328&itemId=20247515510&vendorItemId=3158599929&traceid=V0-113-1640d8dc2891e05d&pt=0&slot=3",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
-      "first_seen": "2026-11-24T17:32:27+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
-      "id": "8802665447",
-      "name": "키저스 언어발달 일회용 방수 턱받이",
-      "price": 4300,
+      "id": "6640702742",
+      "name": "못생겨도 맛있는 애호박 1입",
+      "price": 970,
+      "original_price": 1690,
+      "discount_rate": 42.6,
+      "discount_source": "history",
+      "category": "생활·식품",
+      "category_key": "living",
+      "category_name": "로켓프레시",
+      "image": "https://image2.coupangcdn.com/image/retail/images/1845911457723088-8911a3cc-0274-4ad7-bb6f-696aea588fc2.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=6640702742&itemId=15179344195&vendorItemId=82400627614&traceid=V0-113-2521279b4c57f86a&pt=0&slot=13",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "7825654282",
+      "name": "크린랩 롤백 25cm x 35cm",
+      "price": 7270,
+      "original_price": 9780,
+      "discount_rate": 25.7,
+      "discount_source": "history",
+      "category": "생활·식품",
+      "category_key": "living",
+      "category_name": "주방용품",
+      "image": "https://image15.coupangcdn.com/image/retail/images/392545394552626-29401e94-bf64-47f1-b757-343fa07496fe.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7825654282&itemId=22919691638&vendorItemId=86693839978&traceid=V0-113-504c52a37707b820&pt=0&slot=5",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "9068696519",
+      "name": "신일 박스테이프 폭 48mm x 길이 40m x 두께 0.57mm",
+      "price": 3450,
       "original_price": null,
       "discount_rate": null,
       "discount_source": null,
       "category": "뷰티·패션",
       "category_key": "beauty",
-      "category_name": "출산/유아",
-      "image": "https://image8.coupangcdn.com/image/retail/images/2025/05/26/15/6/7c41dfad-4d1d-4e7a-885e-695466f51986.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8802665447&itemId=25612328339&vendorItemId=92602804583&traceid=V0-113-918147b10203e323&pt=0&slot=29",
+      "category_name": "문구/사무용품",
+      "image": "https://image11.coupangcdn.com/image/retail/images/930519213985665-402cf826-9ad2-4213-a040-f1151bf3f30f.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9068696519&itemId=26631731165&vendorItemId=93604560126&traceid=V0-113-87606ea0fe6f103e&pt=0&slot=15",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
-      "first_seen": "2026-12-03T05:13:48+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "4310015590",
@@ -1120,15 +1098,15 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "뷰티",
-      "image": "https://image12.coupangcdn.com/image/retail/images/22e2f6f4-28b9-4de2-a8a7-316c0567bee43956698407379152028.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=4310015590&itemId=27252916531&vendorItemId=92870397476&traceid=V0-113-5ac31782b55c4140&pt=0&slot=19",
+      "image": "https://image13.coupangcdn.com/image/retail/images/22e2f6f4-28b9-4de2-a8a7-316c0567bee43956698407379152028.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=4310015590&itemId=27252916531&vendorItemId=92870397476&traceid=V0-113-5ac31782b55c4140&pt=0&slot=20",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-01T23:31:12+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "9535412530",
@@ -1140,7 +1118,7 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "출산/유아",
-      "image": "https://image11.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "image": "https://image10.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=4",
       "rocket": true,
       "free_shipping": false,
@@ -1148,7 +1126,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-11-27T15:52:19+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "7742021454",
@@ -1161,14 +1139,14 @@
       "category_key": "beauty",
       "category_name": "뷰티",
       "image": "https://image12.coupangcdn.com/image/retail/images/3760625139148465-fbb340bb-c73c-45b2-be2b-35a566800df1.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7742021454&itemId=20831821410&vendorItemId=87899941732&traceid=V0-113-efb111596ac9a123&pt=0&slot=6",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=7742021454&itemId=20831821410&vendorItemId=87899941732&traceid=V0-113-efb111596ac9a123&pt=0&slot=7",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-01T08:55:18+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8510780911",
@@ -1180,15 +1158,15 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "출산/유아",
-      "image": "https://image2.coupangcdn.com/image/retail/images/1660945635374858-f61b1639-c757-47b3-b871-e79d1d8e1043.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8510780911&itemId=24635173109&vendorItemId=91646131047&traceid=V0-113-ca43c3b6d0743d1c&pt=0&slot=7",
+      "image": "https://img4a.coupangcdn.com/image/retail/images/1660945635374858-f61b1639-c757-47b3-b871-e79d1d8e1043.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8510780911&itemId=24635173109&vendorItemId=91646131047&traceid=V0-113-ca43c3b6d0743d1c&pt=0&slot=6",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-11-30T04:00:06+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "106265",
@@ -1200,15 +1178,15 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "뷰티",
-      "image": "https://image3.coupangcdn.com/image/retail/images/492249120081095-264e0be1-dc68-4867-a84a-c7da042ba53b.png",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=106265&itemId=205447&vendorItemId=3000138986&traceid=V0-113-e573ae7bb530e5de&pt=0&slot=22",
+      "image": "https://image5.coupangcdn.com/image/retail/images/492249120081095-264e0be1-dc68-4867-a84a-c7da042ba53b.png",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=106265&itemId=205447&vendorItemId=3000138986&traceid=V0-113-e573ae7bb530e5de&pt=0&slot=24",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-11-30T04:00:06+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8059755411",
@@ -1220,7 +1198,7 @@
       "category": "뷰티·패션",
       "category_key": "beauty",
       "category_name": "뷰티",
-      "image": "https://image13.coupangcdn.com/image/retail/images/315738342650826-27bae142-185e-4f99-9557-8c053f2bab58.jpg",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/315738342650826-27bae142-185e-4f99-9557-8c053f2bab58.jpg",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8059755411&itemId=27923704185&vendorItemId=90858864367&traceid=V0-113-95b0039747b18185&pt=0&slot=8",
       "rocket": true,
       "free_shipping": false,
@@ -1228,7 +1206,7 @@
         "로켓배송"
       ],
       "first_seen": "2026-12-04T08:53:26+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
     },
     {
       "id": "8921579137",
@@ -1240,15 +1218,35 @@
       "category": "기타",
       "category_key": "etc",
       "category_name": "자동차용품",
-      "image": "https://image6.coupangcdn.com/image/retail/images/2025/07/16/15/6/6b5fcafc-69ea-4111-8aa2-7f84234a2d64.jpg",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8921579137&itemId=26071203379&vendorItemId=93052262472&traceid=V0-113-06b5cada8851e9e5&pt=0&slot=24",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/2025/07/16/15/6/6b5fcafc-69ea-4111-8aa2-7f84234a2d64.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8921579137&itemId=26071203379&vendorItemId=93052262472&traceid=V0-113-06b5cada8851e9e5&pt=0&slot=22",
       "rocket": true,
       "free_shipping": false,
       "tags": [
         "로켓배송"
       ],
       "first_seen": "2026-12-03T05:13:48+09:00",
-      "last_seen": "2026-12-04T08:53:26+09:00"
+      "last_seen": "2026-12-04T22:02:09+09:00"
+    },
+    {
+      "id": "8987595223",
+      "name": "스위코 맥세이프 차량용 무한흡착 핸드폰 거치대",
+      "price": 12630,
+      "original_price": null,
+      "discount_rate": null,
+      "discount_source": null,
+      "category": "기타",
+      "category_key": "etc",
+      "category_name": "자동차용품",
+      "image": "https://img4a.coupangcdn.com/image/vendor_inventory/image_audit/advertiser/1755753356283/4d746a41-e603-4cec-acd2-c650a43ea3d8.jpg",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9613921&subid=hotdeal-bot&pageKey=8987595223&itemId=26322445137&vendorItemId=93299811270&traceid=V0-113-354a27f1e42e9e21&pt=0&slot=56",
+      "rocket": true,
+      "free_shipping": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "first_seen": "2026-12-04T22:02:09+09:00",
+      "last_seen": "2026-12-04T22:02:09+09:00"
     }
   ]
 }
